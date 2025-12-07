@@ -5,4 +5,4 @@ Welcome to the PyApps wiki!
 
 [Operation](https://github.com/Cosmologicalz/PyApps/wiki/operation)
 
-[PyApC][(https://github.com/Cosmologicalz/PyApps/wiki/PyApC](https://github.com/Cosmologicalz/PyApps/wiki/PyAp-Code)
+[PyAp Code](https://github.com/Cosmologicalz/PyApps/wiki/PyAp-Code)
